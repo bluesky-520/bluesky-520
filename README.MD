@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/bluesky-520 -->
 
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=bluesky-520&label=Profile%20views&color=6366f1&style=flat" alt="Profile views" />
+  <img align="right" src="https://komarev.com/ghpvc/?username=bluesky-520s">
 </div>
 
 <h1 align="center">
